@@ -27,8 +27,8 @@ Invoke demo:
     FlowParam param = new FlowParam(flowId, startNodeId, bizData);
     FlowResult result = flowEngine.execute(param);
 ```
-## Flow definition description:
-### Total description:
+## Flow definition description
+### Overall description
 | First level  | Second level   | Third level | Name      | Description                                            |
 |-------|--------|------|---------|-----------------------------------------------|
 | id    |        |      | Flow ID    | Global unique                                         |
@@ -104,4 +104,4 @@ By default, Flow engine don't catch or wrap exception, it throws original except
 
 ### Key naming conversion.
 
-All key of flowengine has no ':", The customize key can start with 'XXX:' or ':'. 'XXX' is namespace.
+All keys of flow engine have no ':", The customize keys can start with 'XXX:' or ':'. 'XXX' is namespace.
