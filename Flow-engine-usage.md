@@ -37,13 +37,21 @@ Invoke demo:
 |       | id     |      | Node ID    | Unique in flow                                      |
 |       | name   |      | Node name    |                                               |
 |       | action |      | Node action    |                                               |
+|       |        |exp   | Spel expression to execute    |                                               |
+|       |        |createExp| Spel expression of creating NodeAction    |  return value should be NodeAction  type  |
+|       |        |flow      |Subflow definition    |                                               |
+|       |        |flowId      | Subflow id    |                                               |
+|       |        |startNodeId | Start node(s) of subflow  |                                               |
 |       | post   |      | Node post handler |  |
 |listeners|||Listener list||
 ||createExp||Create expression of listener||
 |filters|||Filter list||
-||nodeFilters||Node filter list||
+|nodePreHandlerFilters|||Node PreHandler filter list||
+|nodeFilters|||Node filter list||
+|nodePostHandlerFilters|||Node PostHandler filter list||
 |nodeActionFilters|||Node action filter list||
 |runner|||Flow runner|Default is single thread executor|
+|properties|||Flow properties|
 ### 'post' configuration
 
 'post' has several configuration types as follows：
