@@ -6,3 +6,6 @@
 1. Function Enhance：Supporting start node of FlowNodeAction
 1. Function Enhance：More flexible configuration of post handler
 1. Other：Change test cases directory
+
+## V1.0.3
+1. Function Enhance: add filter of NodePreHandler and NodePostHanlder.
