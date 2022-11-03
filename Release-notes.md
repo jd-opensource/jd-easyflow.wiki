@@ -9,3 +9,8 @@
 
 ## V1.0.3
 1. Function Enhance: add filter of NodePreHandler and NodePostHanlder.
+
+## V1.0.4
+1. Function Enhance：Add Event support on transition of fsm.
+1. Function Enhance：init style changed from listen ContextRefreshEvent to implementing SmartLifecycle interface.
+
