@@ -14,3 +14,7 @@
 1. Function Enhance：Add Event support on transition of fsm.
 1. Function Enhance：init style changed from listen ContextRefreshEvent to implementing SmartLifecycle interface.
 
+## V1.0.5
+1、Function Enhance：Add interrupt ability of flow engine and fsm.
+2、Bug Fix：Fix fug about parsing 'createExp' of fsm.
+
