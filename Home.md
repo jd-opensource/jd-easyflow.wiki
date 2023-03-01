@@ -13,7 +13,7 @@ More document will be published later on.
 
 ## Roadmap
 
-Currently, the core modules (fsm、flow engine、bpmn) of jd-easyflow have been open source. The other extension modules (process definition management、 process instance management、audit task……) will be open source later on.
+Currently, the core modules (fsm、flow engine、bpmn) of jd-easyflow have been open source. The other extension modules (process definition management、 process instance management、audit task……) will be open source later on, but the exact time has yet to be decided.
 
 ## Contact us
 
