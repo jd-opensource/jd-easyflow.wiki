@@ -15,10 +15,10 @@
 1. Function Enhance：init style changed from listen ContextRefreshEvent to implementing SmartLifecycle interface.
 
 ## V1.0.5
-1、Function Enhance：Add interrupt ability of flow engine and fsm.
-2、Bug Fix：Fix fug about parsing 'createExp' of fsm.
+1. Function Enhance：Add interrupt ability of flow engine and fsm.
+2. Bug Fix：Fix fug about parsing 'createExp' of fsm.
 
 ## V1.0.6
-1、Function Enhance：Bpmn flow definition add self PreHandler and Action ability.
-2、Function Enhance：Flow engine and Fsm add init check.
-2、Bug Fix：Fix bpmn parellel gateway bug.
+1. Function Enhance：Bpmn flow definition add self PreHandler and Action ability.
+2. Function Enhance：Flow engine and Fsm add init check.
+3. Bug Fix：Fix bpmn parellel gateway bug.
