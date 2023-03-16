@@ -18,3 +18,7 @@
 1、Function Enhance：Add interrupt ability of flow engine and fsm.
 2、Bug Fix：Fix fug about parsing 'createExp' of fsm.
 
+## V1.0.6
+1、Function Enhance：Bpmn flow definition add self PreHandler and Action ability.
+2、Function Enhance：Flow engine and Fsm add init check.
+2、Bug Fix：Fix bpmn parellel gateway bug.
