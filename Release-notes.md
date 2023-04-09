@@ -19,6 +19,16 @@
 2. Bug Fix：Fix fug about parsing 'createExp' of fsm.
 
 ## V1.0.6
-1. Function Enhance：Bpmn flow definition add self PreHandler and Action ability.
-2. Function Enhance：Flow engine and Fsm add init check.
-3. Bug Fix：Fix bpmn parellel gateway bug.
+1. Function Enhance: Bpmn flow definition add self PreHandler and Action ability.
+2. Function Enhance: Flow engine and Fsm add init check.
+3. Bug Fix: Fix bpmn parellel gateway bug.
+
+## V1.0.7
+1. New Feature: Flow definition and flow parser support customize elements. Demo can be seen in funcall_test_001.json of easyflow-extension moduel.
+2. New Feature: Add ReusableThreadFlowRunner for parallel nodes.
+3. Function Enhance: Supporting put null value into Param、Result and Context.
+4. Function Enhance: Add preNodes property in pre part of flow definition. Demo can be seen in flow_prehandler_001.json.
+5. New Feature: Add FlowUtil and FsmUtil for accessing node or state properties.
+6. Module Adjust: Add easyflow-flow-extension module for extension function of jd-easyflow.
+7. New Feature: Add FunCall(Function Call) function supporting param transfer.
+8. New Feature: Add FlowSession supporting data transfer cross flow request.
