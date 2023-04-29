@@ -32,3 +32,6 @@
 6. Module Adjust: Add easyflow-flow-extension module for extension function of jd-easyflow.
 7. New Feature: Add FunCall(Function Call) function supporting param transfer.
 8. New Feature: Add FlowSession supporting data transfer cross flow request.
+
+## V1.0.8
+1、New Feature: Adding Flow level PreHandler and PostHandler.
