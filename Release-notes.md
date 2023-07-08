@@ -35,3 +35,9 @@
 
 ## V1.0.8
 1、New Feature: Adding Flow level PreHandler and PostHandler.
+
+## V1.0.9
+1. New Feature: Add InterruptNodeAction and InterruptFlowListener in easyflow-flow module.
+2. New Feature: Add parse listener in FlowParser and FsmParser.
+3. New Feature: Add more support about "Inclusive Gateway" in easyflow-bpmn module.
+4. New Feature: Add "Terminate End Event" support in easyflow-bpmn module.
