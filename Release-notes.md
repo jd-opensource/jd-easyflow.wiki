@@ -41,3 +41,10 @@
 2. New Feature: Add parse listener in FlowParser and FsmParser.
 3. New Feature: Add more support about "Inclusive Gateway" in easyflow-bpmn module.
 4. New Feature: Add "Terminate End Event" support in easyflow-bpmn module.
+
+## V1.1.0
+1. New Feature: Bpmn module adding Sub Process, Call Activity, Transaction, Loop support.
+2. Feature Enhance: Enhance function of FlowNodeAction.
+3. Feature Enhance: Upgrade bpmn js to v13.2.1.
+4. Other: Remove dependencies of commons-io and commons-collection
+5. Other: Add database script about persistence(process-latest.sql)
