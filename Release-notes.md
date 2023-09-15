@@ -46,5 +46,11 @@
 1. New Feature: Bpmn module adding Sub Process, Call Activity, Transaction, Loop support.
 2. Feature Enhance: Enhance function of FlowNodeAction.
 3. Feature Enhance: Upgrade bpmn js to v13.2.1.
-4. Other: Remove dependencies of commons-io and commons-collection
-5. Other: Add database script about persistence(process-latest.sql)
+4. Other: Remove dependencies of commons-io and commons-collection.
+5. Other: Add database script about persistence(process-latest.sql).
+
+## V1.1.1
+1. New Feature: Support multiple flow in one flow definition file.
+2. New Feature: Bpmn module adding Complex Gateway、Pool、Data Store support.
+3. Feature Enhance: Add log flag on flow definition.
+4. Feature Adjust: Move LoopNodeAction to core module easyflow-flow.
