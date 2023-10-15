@@ -54,3 +54,7 @@
 2. New Feature: Bpmn module adding Complex Gateway、Pool、Data Store support.
 3. Feature Enhance: Add log flag on flow definition.
 4. Feature Adjust: Move LoopNodeAction to core module easyflow-flow.
+
+## V1.1.2
+1. Feature Enhance: Supporting more bpmn elements.
+2. Bug Fix: Fix bpmn default flow converter bug.
