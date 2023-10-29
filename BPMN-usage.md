@@ -32,7 +32,7 @@ Referring BPMNDesigner.html. Import the js and css, define a div, render by java
 new J.FlowControl({$container: $("#flowControl")}).render();
 ```
 #### Page function introduction
-![bpmn-en](https://foruda.gitee.com/images/1698596479286596111/5136eb81_10198589.png "bpmn-en.png")
+![bpmn-en](https://github.com/liyuliang-zz/resources/blob/main/images/bpmn-en.png "bpmn-en.png")
 The most functions of flow designer page are intuitive.
 ##### Form at the page top
 
