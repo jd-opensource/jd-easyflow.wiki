@@ -32,7 +32,7 @@ Referring BPMNDesigner.html. Import the js and css, define a div, render by java
 new J.FlowControl({$container: $("#flowControl")}).render();
 ```
 #### Page function introduction
-![bpmn page](https://foruda.gitee.com/images/1698580932065100460/08d90a1f_10198589.png "bpmn.png")
+
 The most functions of flow designer page are intuitive.
 ##### Form at the page top
 
@@ -163,7 +163,7 @@ new J.FlowControl({$container: $("#flowControl")}).render();
 
 3、Copy flow definition to  flow path of FlowEngine.
 
-4、Invoke flow engine，see [Flow engine usage]()。
+4、Invoke flow engine，see [Flow engine usage](https://github.com/jd-opensource/jd-easyflow/wiki/Flow-engine-usage)。
 
 ### Suggestion in practice.
 
