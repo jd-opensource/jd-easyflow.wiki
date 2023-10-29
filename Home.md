@@ -1,6 +1,7 @@
 ## Documents
 
 Flow engine usage: [Flow engine usage](https://github.com/JDEasyFlow/jd-easyflow/wiki/Flow-engine-usage)
+BPMN usage: [BPMN usage](https://github.com/JDEasyFlow/jd-easyflow/wiki/BPMN-usage)
 
 Chinese introduce documents: 
 * https://developer.jdcloud.com/article/2604?mid=30
