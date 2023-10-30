@@ -152,12 +152,12 @@ new J.FlowControl({$container: $("#flowControl")}).render();
 ### Java application integration
 
 1、Import jar，maven GAV is as follow：
-`
+```
         <dependency>
             <groupId>com.jd.easyflow</groupId>
             <artifactId>coffee-service-flow-bpmn</artifactId>
         </dependency>
-`
+```
 
 2、Set flowParser of FlowEngine to com.jd.easyflow.flow.bpmn.BpmnFlowParser
 
