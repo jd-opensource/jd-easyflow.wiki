@@ -60,5 +60,5 @@
 2. Bug Fix: Fix bpmn default flow converter bug.
 
 ## V1.1.3
-1. Feature Adjust: Format of fsm and flow is changed to createExp format.
+1. Feature Adjust: Format of fsm and flow parse listener is changed to createExp format.
 2. Feature Adjust: The name of Listener and Filter in BPMN panel is changed to Listeners and Filters.
