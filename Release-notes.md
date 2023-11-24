@@ -62,3 +62,8 @@
 ## V1.1.3
 1. Feature Adjust: Format of fsm and flow parse listener is changed to createExp format.
 2. Feature Adjust: The name of Listener and Filter in BPMN panel is changed to Listeners and Filters.
+
+## V1.1.4
+1. New Feature: Flow and Fsm elements implement LifeCycle interface.
+2. New Feature:  Fsm add filter support.
+
