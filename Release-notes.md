@@ -67,3 +67,7 @@
 1. New Feature: Flow and Fsm elements implement LifeCycle interface.
 2. New Feature:  Fsm add filter support.
 
+## V1.1.5
+1、Bug Fix: Fix escaped character incorrect issue when converting BPMN xml to json.
+2、Feature Enhance: Adding 'category' form element on BPMN Designer.
+3、Other: Adding field and index on database script.
