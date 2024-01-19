@@ -71,3 +71,12 @@
 1、Bug Fix: Fix escaped character incorrect issue when converting BPMN xml to json.
 2、Feature Enhance: Adding 'category' form element on BPMN Designer.
 3、Other: Adding field and index on database script.
+
+## V1.1.6
+1、Feature Enhance: Adding Biz Context to the Context of Flow Engine and Fsm Context & Adding dataMap to Result.
+2、Feature Enhance: Adding properties to FlowEngine and FsmManager.
+3、Feature Enhance: Adding timeout support on FlowEngine Multi-Thread Runner.
+4、Feature Enhance: Adding row mode of properties element on BPMN Pannel.
+5、Feature Enhance: Adding TransitionUtil for manually Post.
+6、Performance Optimize: Optimize Map performance of SPEL root.
+7、Performance Optimize: Change Stack to ArrayDeque of FlowContextImpl.
