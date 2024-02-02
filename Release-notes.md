@@ -80,3 +80,6 @@
 1. Feature Enhance: Adding TransitionUtil for manually Post.
 1. Performance Optimize: Optimize Map performance of SPEL root.
 1. Performance Optimize: Change Stack to ArrayDeque of FlowContextImpl.
+
+## V1.1.7
+1. New Feature: Adding customizing ElEvaluator ability.
