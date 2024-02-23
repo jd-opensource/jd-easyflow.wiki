@@ -83,3 +83,9 @@
 
 ## V1.1.7
 1. New Feature: Adding customizing ElEvaluator ability.
+
+## V1.1.8
+1. Function Adjust：Inner key prefix adjust to start with underline(_).
+1. Performance Optimize：Flow performance optimize.
+1. Feature Enhance：Add method and constants about namespace.
+1. New Feature: Add POC class of flow engine and fsm.
