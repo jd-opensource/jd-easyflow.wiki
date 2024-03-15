@@ -89,3 +89,7 @@
 1. Performance Optimize：Flow performance optimize.
 1. Feature Enhance：Add methods and constants about namespace.
 1. New Feature: Add POC class of flow engine and fsm.
+
+## V1.1.9
+1. Feature Enhance: Adding parentContext and parentNodeContext field in FlowContext, And applying to FlowNodeAction.
+1. Spel Mistake Correct：'seDataMap' method name in FlowParam、FlowResult、FsmParam and FsmResult correct to 'setDataMap'
