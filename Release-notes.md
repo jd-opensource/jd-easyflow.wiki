@@ -93,3 +93,8 @@
 ## V1.1.9
 1. Feature Enhance: Adding parentContext and parentNodeContext field in FlowContext, And applying to FlowNodeAction.
 1. Spel Mistake Correct：'seDataMap' method name in FlowParam、FlowResult、FsmParam and FsmResult correct to 'setDataMap'
+
+## V1.2.0
+1. API MODIFY!: Decoupling common-lang3 jar. Replace org.apache.commons.lang3.tuple.Pair/Triple with com.jd.easyflow.flow.util.Pair/Triple
+1. Function Enhance: Adding listener and filter of FlowPreandler and FlowPostHandler
+1. Dependency Adjust: Changing the version of activiti-bpmn-converter from 7.1.134 to 7.1.0.M6
