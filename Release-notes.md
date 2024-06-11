@@ -50,45 +50,45 @@
 5. Other: Add database script about persistence(process-latest.sql).
 
 ## V1.1.1
-1. New Feature: Support multiple flow in one flow definition file.
-2. New Feature: Bpmn module adding Complex Gateway、Pool、Data Store support.
-3. Feature Enhance: Add log flag on flow definition.
-4. Feature Adjust: Move LoopNodeAction to core module easyflow-flow.
+1. New Feature: Support multiple flow in one flow definition file
+2. New Feature: Bpmn module adding Complex Gateway、Pool、Data Store support
+3. Feature Enhance: Add log flag on flow definition
+4. Feature Adjust: Move LoopNodeAction to core module easyflow-flow
 
 ## V1.1.2
-1. Feature Enhance: Supporting more bpmn elements.
-2. Bug Fix: Fix bpmn default flow converter bug.
+1. Feature Enhance: Supporting more bpmn elements
+2. Bug Fix: Fix bpmn default flow converter bug
 
 ## V1.1.3
-1. Feature Adjust: Format of fsm and flow parse listener is changed to createExp format.
-2. Feature Adjust: The name of Listener and Filter in BPMN panel is changed to Listeners and Filters.
+1. Feature Adjust: Format of fsm and flow parse listener is changed to createExp format
+2. Feature Adjust: The name of Listener and Filter in BPMN panel is changed to Listeners and Filters
 
 ## V1.1.4
-1. New Feature: Flow and Fsm elements implement LifeCycle interface.
-2. New Feature:  Fsm add filter support.
+1. New Feature: Flow and Fsm elements implement LifeCycle interface
+2. New Feature:  Fsm add filter support
 
 ## V1.1.5
-1. Bug Fix: Fix escaped character incorrect issue when converting BPMN xml to json.
-1. Feature Enhance: Adding 'category' form element on BPMN Designer.
-1. Other: Adding field and index on database script.
+1. Bug Fix: Fix escaped character incorrect issue when converting BPMN xml to json
+1. Feature Enhance: Adding 'category' form element on BPMN Designer
+1. Other: Adding field and index on database script
 
 ## V1.1.6
-1. Feature Enhance: Adding Biz Context to the Context of Flow Engine and Fsm Context & Adding dataMap to Result.
-1. Feature Enhance: Adding properties to FlowEngine and FsmManager.
-1. Feature Enhance: Adding timeout support on FlowEngine Multi-Thread Runner.
-1. Feature Enhance: Adding row mode of properties element on BPMN Pannel.
-1. Feature Enhance: Adding TransitionUtil for manually Post.
-1. Performance Optimize: Optimize Map performance of SPEL root.
-1. Performance Optimize: Change Stack to ArrayDeque of FlowContextImpl.
+1. Feature Enhance: Adding Biz Context to the Context of Flow Engine and Fsm Context & Adding dataMap to Result
+1. Feature Enhance: Adding properties to FlowEngine and FsmManager
+1. Feature Enhance: Adding timeout support on FlowEngine Multi-Thread Runner
+1. Feature Enhance: Adding row mode of properties element on BPMN Pannel
+1. Feature Enhance: Adding TransitionUtil for manually Post
+1. Performance Optimize: Optimize Map performance of SPEL root
+1. Performance Optimize: Change Stack to ArrayDeque of FlowContextImpl
 
 ## V1.1.7
-1. New Feature: Adding customizing ElEvaluator ability.
+1. New Feature: Adding customizing ElEvaluator ability
 
 ## V1.1.8
 1. Function Adjust：Inner key prefix adjust to start with underline(_).
-1. Performance Optimize：Flow performance optimize.
-1. Feature Enhance：Add methods and constants about namespace.
-1. New Feature: Add POC class of flow engine and fsm.
+1. Performance Optimize：Flow performance optimize
+1. Feature Enhance：Add methods and constants about namespace
+1. New Feature: Add POC class of flow engine and fsm
 
 ## V1.1.9
 1. Feature Enhance: Adding parentContext and parentNodeContext field in FlowContext, And applying to FlowNodeAction.
@@ -98,3 +98,7 @@
 1. API MODIFY!: Decoupling common-lang3 jar. Replace org.apache.commons.lang3.tuple.Pair/Triple with com.jd.easyflow.flow.util.Pair/Triple
 1. Function Enhance: Adding listener and filter of FlowPreandler and FlowPostHandler
 1. Dependency Adjust: Changing the version of activiti-bpmn-converter from 7.1.134 to 7.1.0.M6
+
+## V1.2.1
+1、New Feature: Adding timeout ciruit breaker in flow extension module
+2、Function Optimize:  Adjusting Spring ApplicationContext of Flow Engine and Fsm Manager injecting manner
