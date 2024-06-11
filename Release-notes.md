@@ -100,5 +100,5 @@
 1. Dependency Adjust: Changing the version of activiti-bpmn-converter from 7.1.134 to 7.1.0.M6
 
 ## V1.2.1
-1、New Feature: Adding timeout ciruit breaker in flow extension module
-2、Function Optimize:  Adjusting Spring ApplicationContext of Flow Engine and Fsm Manager injecting manner
+1. New Feature: Adding timeout ciruit breaker in flow extension module
+1. Function Optimize:  Adjusting Spring ApplicationContext of Flow Engine and Fsm Manager injecting manner
