@@ -102,3 +102,9 @@
 ## V1.2.1
 1. New Feature: Adding timeout ciruit breaker in flow extension module
 1. Function Optimize:  Adjusting Spring ApplicationContext of Flow Engine and Fsm Manager injecting manner
+
+## V1.2.2
+1. Function Adjust：FlowContextImpl and FlowSessionImpl Support put null value (throw exception before)
+1. Function Adjust：The type of currentLoopIndex in LoopNodeAction change from int to long
+1. Function Adjust：Spel context in TimeoutNodeActionFilter adding timeoutConfig 
+1. Function Enhance：Adding log flag in InclusiveCheckPreHandler/MultiCheckPreHandler/SessionMultiCheckPreHandler.
