@@ -108,3 +108,8 @@
 1. Function Adjust：The type of currentLoopIndex in LoopNodeAction change from int to long
 1. Function Adjust：Spel context in TimeoutNodeActionFilter adding timeoutConfig 
 1. Function Enhance：Adding log flag in InclusiveCheckPreHandler/MultiCheckPreHandler/SessionMultiCheckPreHandler.
+
+## V1.3.0
+1. Adjust log flag logic of flow engine.
+1. Add timeoutMillis on TimeoutNodeActionFilter and Add interruptOnTimeout on TimeoutTemplate.
+1. I18n adjustment.
