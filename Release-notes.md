@@ -113,3 +113,8 @@
 1. Adjust log flag logic of flow engine.
 1. Add timeoutMillis on TimeoutNodeActionFilter and Add interruptOnTimeout on TimeoutTemplate.
 1. I18n adjustment.
+
+## V1.3.1
+1. Bug Fix. Fix BPMN Designer Unique ID validation logic
+1. Dependency upgrade. Upgrade spring to 5.3.39
+1. Naming correct. Correct "pannel" to "panel" in BPMN Designer code
