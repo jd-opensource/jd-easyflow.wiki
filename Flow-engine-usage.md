@@ -2,7 +2,7 @@
 There are quickstart test cases in test folder of sources. You can run or debug to learn the usage and principle.
 ### Basic
 
-See https://github.com/jd-opensource/jd-easyflow/blob/master/easyflow-flow/src/test/java/com/jd/easyflow/flow/quickstart/QuickStartTest.java
+See https://github.com/jd-opensource/jd-easyflow/blob/master/README.md
 
 ### Spring
 Inject FlowEngine and use as normal bean. Demo are as follows:
