@@ -10,11 +10,9 @@ BPMN usage: [BPMN usage](https://github.com/JDEasyFlow/jd-easyflow/wiki/BPMN-usa
 * https://developer.jdcloud.com/article/2604?mid=30
 * https://blog.csdn.net/jjtliyl/article/details/122800176 
 
-More document will be published later on.
-
 ## Roadmap
 
-Currently, the core modules (fsm、flow engine、bpmn) of jd-easyflow have been open source. The other extension modules (process definition management、 process instance management、audit task……) will be open source later on, but the exact time has yet to be decided.
+The doc of process and task module will be publish later on.
 
 ## Contact us
 
