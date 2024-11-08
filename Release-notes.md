@@ -118,3 +118,7 @@
 1. Bug Fix. Fix BPMN Designer Unique ID validation logic
 1. Dependency upgrade. Upgrade spring to 5.3.39
 1. Naming correct. Correct "pannel" to "panel" in BPMN Designer code
+
+## V1.4.0
+1. New Feature Release. Open source process and task module.
+
