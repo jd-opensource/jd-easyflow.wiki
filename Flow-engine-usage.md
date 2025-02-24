@@ -33,25 +33,44 @@ Invoke demo:
 |-------|--------|------|---------|-----------------------------------------------|
 | id    |        |      | Flow ID    | Global unique                                         |
 | name  |        |      | Flow name    |                                               |
-| nodes |        |      | Node list    |                                               |
+| pre  |        |      | Flow pre handler    |string or object type                                               |
+|   |createExp        |      | EL creating pre handler    |the return type should be FlowPreHandler type                                               |
+| nodes |        |      | Node list    | array type                                              |
 |       | id     |      | Node ID    | Unique in flow                                      |
 |       | name   |      | Node name    |                                               |
-|       | action |      | Node action    |                                               |
+|   |start        |      | start node flag   |boolean type                                               |
+|   |properties        |      | node properties   |object type                                               |
+|   |pre        |      | node pre handler  |                                              |
+|   |        |createExp      | EL creating pre handler  | the return type should by NodePreHandler type                                             |
+|   |        |exp      | EL to execute |                                              |
+|   |type        |      | pre handler type  |  multiCheck/inclusiveCheck                                            |
+|   |preNodes        |      | pre nodes list  |                                             |
+|       | action |      | Node action    | string or object type                                              |
 |       |        |exp   | Spel expression to execute    |                                               |
 |       |        |createExp| Spel expression of creating NodeAction    |  return value should be NodeAction  type  |
 |       |        |flow      |Subflow definition    |                                               |
 |       |        |flowId      | Subflow id    |                                               |
 |       |        |startNodeId | Start node(s) of subflow  |                                               |
 |       | post   |      | Node post handler |  |
+|       |    |createExp      | EL creating post handler |the return type should be NodePostHanlder type  |
+|       |    |exp      | EL to execute  |
+|       |    |other config      | see description bellow about post  |
+| post  |        |      | Flow post handler    |string or object type                                               |
+|   |createExp        |      | EL creating post handler    |the return type should be FlowPostHandler type                                               |
 |listeners|||Listener list||
 ||createExp||Create expression of listener||
 |filters|||Filter list||
-|nodePreHandlerFilters|||Node PreHandler filter list||
 |nodeFilters|||Node filter list||
-|nodePostHandlerFilters|||Node PostHandler filter list||
+|nodePreHandlerFilters|||Node PreHandler filter list||
 |nodeActionFilters|||Node action filter list||
+|nodePostHandlerFilters|||Node PostHandler filter list||
+|flowPreHandlerFilters|||Flow PostHandler filter list||
+|flowPostHandlerFilters|||Flow PostHandler filter list||
 |runner|||Flow runner|Default is single thread executor|
 |properties|||Flow properties|
+|parseListeners|||Flow parse listener list|
+|logFlag|||true/false, log flag|
+
 ### 'post' configuration
 
 'post' has several configuration types as follows：
