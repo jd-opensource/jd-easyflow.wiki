@@ -122,3 +122,19 @@
 ## V1.4.0
 1. New Feature Release. Open source process and task module.
 
+## V1.4.1
+1. Function Optimize: Optimize log print about exception print, supporting logFlag
+1. Bug Fix: Fix bpmn file exporting issue
+1. Bug Fix: Fix parallel gateway and inclusive gateway NPE exception in special scenario
+
+## V1.4.2
+1. Function Optimize: Optimize  log print about JSON print
+1. Function Enhance: Add 'result' field in event object of FLOW_ENGINE_COMPLETE and FSM_MANAGER_COMPLETE event
+1. Bug Fix: Fix return null in ExpFilter issue
+1. Function Optimize: Add field in ActionParseParam, PostParseParam and PreParseParam
+1. Function Enhance: Add global pre and post listener on FlowParser and FsmParser
+1. Function Adjust: Add NodeContext and FlowContext on param of NodePrePropertyGetter
+
+
+
+
