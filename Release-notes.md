@@ -135,6 +135,22 @@
 1. Function Enhance: Add global pre and post listener on FlowParser and FsmParser
 1. Function Adjust: Add NodeContext and FlowContext on param of NodePrePropertyGetter
 
-
+## V1.5.0
+1. Function Adjustment: FlowContext, FlowContextImpl, FlowParam, FlowResult have removed the setData method. The dataMap or data is initialized to ConcurrentHashMap.
+1. Function Adjustment: properties of Flow, FlowNode, NodeImpl, Fsm, State, StateImpl is adjusted to fixed ConcurrentHashMap.
+1. Function Enhancement: Add buildAndInit method in FlowBuilder, FsmBuilder.
+1. New Function: Add throwExceptionOnTimeout field in MultipleThreadFlowRunner and ReusableThreadFlowRunner, default to false.
+1. Code Improvement: Add JsonIgonre annotation in FlowContext, Flow, FsmContext.
+1. Function Enhancement: Add parseEl field in FlowParseEvent, FsmParseEvent.
+1. Function Enhancement: Full support for inclusive gateways has been implemented. See InclusiveCheckPreHandler, ProcessInclusiveCheckHelper, and other related classes for details.
+1. New Function: MultiCheckPreHandler and InclusiveCheckPreHandler have added a list of executing preceding nodes, with the key being FlowConstants.NODECTX_PREVIOUS_NODES.
+1. Function Adjustment: NodePrePropertyGetter has changed getCheckType(NodeContext nodeContext, FlowContext flowContext) back to getCheckType(), and added the getPreNodes() method.
+1. Function Enhancement: Added FlowNodeLinkUtil and FsmStateLinkUtil for connectivity judgment of process definitions. Enhanced process definition connectivity check capabilities. See AllFlowNodeLinkChecker, FlowNodeLinkCheckFlowParseListener, AllFsmStateLinkChecker, FsmStateLinkCheckFsmParseListener, and other related classes for details.
+1. Function Adjustment: Adjusted the package path of ExpNodeActionDotCheckFlowParseListener.
+1. Function Enhancement: The timeout extension module has added TimeoutFlowFilter. Added a singleton method getInstance to TimeoutTemplate.
+1. Function Adjustment: Adjusted the logic for getting preCheckType and configPreCheckNodes in StdProcessFlowListener. Generally, there is no impact on most scenarios.
+1. Function Adjustment: Removed the defaultExecMode field from TaskClientService.
+1. Function Adjustment: Corrected the SQL file syntax.
+1. Function Adjustment: Added dataviewcfg.selectTypeTip to the message of dataview.
 
 
