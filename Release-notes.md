@@ -153,4 +153,17 @@
 1. Function Adjustment: Corrected the SQL file syntax.
 1. Function Adjustment: Added dataviewcfg.selectTypeTip to the message of dataview.
 
-
+## V1.6.0
+1. Feature Enhancement: FlowEventListener adds the base class BaseFlowEventListener, and the built-in listeners are adjusted to inherit from this class. The acceptedEvents attribute can be configured.
+1. Feature Enhancement: Each Filter in the flow module adds a base class for easier use by the user.
+1. Feature Enhancement: All Filters in the flow module are uniformly managed in the newly added FilterManager. The get/set methods for Filters in Flow and FlowEngine are removed. The internal processing logic of all Filters is optimized, and FilterChain is adjusted from a class to an interface.
+1. New Feature: The Filter in the flow module adds the getOrder method. On the one hand, it supports sorting Filters by order from large to small. On the other hand, if the order is less than 0, it will be executed after the listener. The base class BaseFilter has the order attribute. The related functions in the process module also add order support.
+1. Function Adjustment: The reference of the currentNode returned by runNode in BaseFlowRunner is adjusted (no impact if the NodeContext return value of the node Filter remains unchanged). After executing FlowPreHandler, the result is placed in the context for the Listener to use (this Listener is rarely used).
+1. Function Adjustment: Some set methods in NodeContext are adjusted from public to protected to prevent accidental calls in NodeAction. If needed, NodeContextAccessor can be used.
+1. Feature Enhancement: EventNodeAction and EventPostHandler add the autoAddEventFlowListener field, which is true by default. It automatically adds EventFlowListener without the need for configuration in the process definition.
+1. Feature Enhancement: The process definition parsing adds support for types such as event and interrupt. When parsing BPMN, it is directly parsed as "type": "event".
+1. New Functionality: The buildAndInit method of FlowBuilder adds a flowParser parameter.
+1. Feature Enhancement: The conditional branch in ConditionalNodePostHandler is adjusted from Map to object to improve performance. The result of ExecutorNodePostHandler is adjusted from List<String> to Object to support more types. The parsing capability of AbstractNodePostHandler is enhanced, supporting the configuration of createExp, and dataMap also supports createExp and fixedValue.
+1. Feature Enhancement: FlowNodeLinkUtil adds support for toMap, and FsmStateLinkUtil adds support for toState.
+1. Function Adjustment: The usage of the filter result in the state machine TransitionImpl is adjusted (no impact if the migration filter result remains unchanged).
+1. Bug Fix: The problem with the dataview self custom control is fixed.
