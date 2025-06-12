@@ -170,5 +170,5 @@
 
 ## V1.6.1
 1. Bug Fix: Fix inner filter of flow engine issue.
-2. Function Enhance: Add BaseNodeFilter.
+2. Function Enhancement: Add BaseNodeFilter.
 
