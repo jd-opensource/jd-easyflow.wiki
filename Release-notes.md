@@ -167,3 +167,8 @@
 1. Feature Enhancement: FlowNodeLinkUtil adds support for toMap, and FsmStateLinkUtil adds support for toState.
 1. Function Adjustment: The usage of the filter result in the state machine TransitionImpl is adjusted (no impact if the migration filter result remains unchanged).
 1. Bug Fix: The problem with the dataview self custom control is fixed.
+
+## V1.6.1
+1. Bug Fix: Fix inner filter of flow engine issue.
+2. Function Enhance: Add BaseNodeFilter.
+
