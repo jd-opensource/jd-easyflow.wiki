@@ -170,5 +170,18 @@
 
 ## V1.6.1
 1. Bug Fix: Fix inner filter of flow engine issue.
-2. Function Enhancement: Add BaseNodeFilter.
+1. Function Enhancement: Add BaseNodeFilter.
+
+## V1.6.2
+1. New Feature: The easyflow-flow, easyflow-flow-bpmn, and easyflow-process modules have added compensation capabilities.
+1. New Feature: The easyflow-flow-extension module has added a dead loop node checker.
+1. New Feature: The easyflow-flow-extension module has added thread-level Interrupt capability after process interruption.
+1. New Feature: The easyflow-process-client module has added a check for the NO_OPENING mode of the start node.
+1. Enhancement: The easyflow-process-client module has added the ability for nodes to flow back to themselves.
+1. Enhancement: MultipleThreadFlowRunner has added support for interruption after exceptions.
+1. Enhancement: The put method of NodeContext has been adjusted to be thread-safe.
+1. Enhancement: FlowNodeAction has added the ability to rewrite the logic for handling input and output parameters.
+1. Enhancement: Nodes have added the NODECTX_NEXT_NODES attribute for logical post-nodes.
+1. Optimization: Lock granularity has been refined.
+1. Code Optimization: Some redundant code has been deleted.
 
