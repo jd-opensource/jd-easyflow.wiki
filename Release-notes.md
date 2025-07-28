@@ -185,3 +185,7 @@
 1. Optimization: Lock granularity has been refined.
 1. Code Optimization: Some redundant code has been deleted.
 
+## V1.6.3
+1. Enhancement: FlowContext,FlowParam,FlowResult and NodeContext implements Serializable interface.
+2、New Feature: easyflow-flow-extension module add FlowParam serialization ability.
+
