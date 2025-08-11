@@ -187,5 +187,15 @@
 
 ## V1.6.3
 1. Enhancement: FlowContext,FlowParam,FlowResult and NodeContext implements Serializable interface.
-2、New Feature: easyflow-flow-extension module add FlowParam serialization ability.
+1. New Feature: easyflow-flow-extension module add FlowParam serialization ability.
+
+## V1.6.4
+1. Function Enhancement: The JSON tool class abstracts JsonFacade to support different implementation adaptations.
+1. Function Enhancement: EventNodeAction, NodePostHandler, and LoopNodeAction now support parsing in scenarios where parseEl is false.
+1. Bug Fix: The process definition modification page in the management backend has added validation to prevent the process ID from being modified. The process definition list page now supports server-side null field non-returning JSON serialization configuration. Fixed the issue where the process definition ID field was mistakenly taken as the sub-process definition ID when adding a new process definition. Fixed the missing placeholder index issue in the messages file.
+1. Function Enhancement and Adjustment: The return type of the schedule method in ProcessScheduleExport has been adjusted from ExportResponse<Object> to ExportResponse<ScheduleProcessRes>. The return type of the executeTask method in ProcessTaskExport has been adjusted from ExportResponse<Object> to ExportResponse<ExecuteTaskRes>. The ProcessExecuteRes class in the ProcessScheduleClientService has added the result and dataMap fields.
+1. Function Enhancement and Adjustment: In StdFlowEngineImpl, when parsing process definitions, the version number of sub-processes is uniformly set to be the same as the main process version. All sub-processes are uniformly placed in memory with the same version number as the main process.
+1. Function Enhancement and Adjustment: When reporting process definitions, all sub-processes are also reported, with the version number being the same as the main process version. The process definition save has improved locking and transaction functionality. Fixed the issue where the latest flag was not updated when modifying sub-processes.
+1. Function Adjustment: The StdSubFlowParseListener class has been removed from the process-client module.
+1. Function Enhancement: FlowNodeAction has added the ability to pass in a Flow object.
 
