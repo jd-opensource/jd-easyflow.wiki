@@ -199,3 +199,8 @@
 1. Function Adjustment: The StdSubFlowParseListener class has been removed from the process-client module.
 1. Function Enhancement: FlowNodeAction has added the ability to pass in a Flow object.
 
+## V1.6.5
+1. Function Enhancement and Bug Fixing: The process instance view page and task view page in the management backend have added compatibility for displaying non-database-maintained process definitions. The process instance detail page has added a field for the parent process instance number. The bug that prevented the process definition editing page from forcing the modification of parent-child processes has been fixed.
+1. New Function: ProcessInstanceExport has added a method to query process instances based on the parent process instance number. An index needs to be added to parent_instance_no.
+1. Function Enhancement: When the start node is null during workflow execution and the process definition has no start node, the execution from null has been adjusted to throw an exception. The start node check mechanism for process initiation has been improved.
+1. Function Improvement: When re-executing a process instance, the logic for updating the parent process instance number has been added to solve the problem of inconsistent data in abnormal scenarios.
