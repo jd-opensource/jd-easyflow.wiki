@@ -204,3 +204,9 @@
 1. New Function: ProcessInstanceExport has added a method to query process instances based on the parent process instance number. An index needs to be added to parent_instance_no.
 1. Function Enhancement: When the start node is null during workflow execution and the process definition has no start node, the execution from null has been adjusted to throw an exception. The start node check mechanism for process initiation has been improved.
 1. Function Improvement: When re-executing a process instance, the logic for updating the parent process instance number has been added to solve the problem of inconsistent data in abnormal scenarios.
+
+## V1.6.6
+1. Remove the commons-lang3 dependency and adjust the related code.
+1. Adjust the package paths of PropertyUtil and MessageUtil, and define SpelHelper as a Spring bean for initialization.
+1. Move the flow.local.load and flow.local.push configurations in StdFlowEngineImpl and StdFsmManager to the XML file.
+
