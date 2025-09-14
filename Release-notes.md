@@ -210,3 +210,12 @@
 1. Adjust the package paths of PropertyUtil and MessageUtil, and define SpelHelper as a Spring bean for initialization.
 1. Move the flow.local.load and flow.local.push configurations in StdFlowEngineImpl and StdFsmManager to the XML file.
 
+## V1.6.7
+1. Internal logic adjustment: Removed unused methods in CacheService.
+1. Internal logic adjustment: SpelHelper was deleted, and related functions were moved to SpelEvaluator.
+1. Function enhancement: FlowNodeAction now supports multi-level sub-process scenarios when sub-process configuration is in properties.
+1. Internal logic adjustment: The code in the Action annotation of Export was changed from a number to a method name.
+1. Internal logic adjustment: Dependency on commons-lang3 was removed.
+1. New feature: Added a node rollback method ProcessToolExport.rollbackNode.
+1. Bug fix: Fixed the issue where, in persistent mode, when a node was imported and changed to ACTIVE, the retry pre-judgment was false, causing it not to be executed.
+
