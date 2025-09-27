@@ -219,3 +219,10 @@
 1. New feature: Added a node rollback method ProcessToolExport.rollbackNode.
 1. Bug fix: Fixed the issue where, in persistent mode, when a node was imported and changed to ACTIVE, the retry pre-judgment was false, causing it not to be executed.
 
+## V1.6.8
+1. Enhancement of process instance execution record function: The persistence scenarios of ProcessNodeExecution have been expanded, supporting no persistence, persistence when flowing to the next node (default), persistence when an event occurs or when flowing to the next node, and full persistence. During persistence, event ID and actionResult records have been added.
+1. Enhancement: StdProcessFsmListener has added the function of automatically filling _state_enter or _state_check based on processInstance when the event is empty.
+1. Enhancement: The CountDownLatch in MultipleThreadFlowRunner has been abstracted as Lock.
+1. Enhancement: The StdNodeContext has added the actionResult field.
+1. Bug fix: Fixed the issue where ElRootMap's containsKey returned null (no related impact).
+
