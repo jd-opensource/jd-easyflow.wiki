@@ -226,3 +226,6 @@
 1. Enhancement: The StdNodeContext has added the actionResult field.
 1. Bug fix: Fixed the issue where ElRootMap's containsKey returned null (no related impact).
 
+## V1.6.9
+1.Function adjustment: The Lock in MultipleThreadFlowRunner is restored to CountDownLatch (no impact on functionality).
+
