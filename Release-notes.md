@@ -229,3 +229,13 @@
 ## V1.6.9
 1.Function adjustment: The Lock in MultipleThreadFlowRunner is restored to CountDownLatch (no impact on functionality).
 
+## V1.6.10
+1. Function Enhancement: Added card element in the dynamic form dataview.
+1. Function Enhancement: Added methods for expression template calculation in the ElEvaluator of the process engine.
+1. Function Enhancement and Adjustment: Added JSON serialization functionality in the process parameter persistence and set it as the default method.
+1. Function Adjustment: Changed the default event of the event node in the workflow module process engine from NONE to empty.
+1. Function Enhancement: Added the updateProcessExtData method in the ProcessRuntimeManager.
+1. Function Enhancement: Added the refresh time point, process context, and node context in the array parameters of the workflow refresh event.
+1. Function Enhancement: Added the flowBeforeProcess configuration in the workflow refresh.
+1. Function Enhancement: Added the NODE_INSTANCE_EXEC_START and NODE_INSTANCE_EXEC_END events in the workflow module.
+
