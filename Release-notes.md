@@ -239,3 +239,7 @@
 1. Function Enhancement: Added the flowBeforeProcess configuration in the workflow refresh.
 1. Function Enhancement: Added the NODE_INSTANCE_EXEC_START and NODE_INSTANCE_EXEC_END events in the workflow module.
 
+## V1.6.11
+1. New Function. Pagination query method for process node execution records (process_node_execution) has been added.
+2. Function Enhancement. The isCount() method for pagination queries is now enabled, default is true.
+3. Function Enhancement. Getter and setter methods have been added to some class fields.
