@@ -243,3 +243,9 @@
 1. New Function. Pagination query method for process node execution records (process_node_execution) has been added.
 2. Function Enhancement. The isCount() method for pagination queries is now enabled, default is true.
 3. Function Enhancement. Getter and setter methods have been added to some class fields.
+
+## V1.7.0
+The relevant code has been modified to support JDK9+. The changes are as follows:
+1. The javax.annotation.PostConstruct and javax.annotation.Resource annotations have been removed from the Java classes and replaced with Spring XML configuration.
+1. The javax.servlet-related classes in the Controller have been removed and replaced with Spring's NativeWebRequest to obtain relevant data. The related methods have been adjusted.
+1. The sample has added JakartaSampleAuthFilter to support Jakarta EE.
