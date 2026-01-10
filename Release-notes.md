@@ -249,3 +249,10 @@ The relevant code has been modified to support JDK9+. The changes are as follows
 1. The javax.annotation.PostConstruct and javax.annotation.Resource annotations have been removed from the Java classes and replaced with Spring XML configuration.
 1. The javax.servlet-related classes in the Controller have been removed and replaced with Spring's NativeWebRequest to obtain relevant data. The related methods have been adjusted.
 1. The sample has added JakartaSampleAuthFilter to support Jakarta EE.
+
+## V1.7.1
+1. Add the formId configuration at the process level in taskDetail of process definition.
+1. Add a prompt message of force update process definition.
+1. Adjust the event sequence of StdProcessFsmListener to be consistent with StdProcessFlowListener.
+1. Add ExportRequestBuilder on the client side to support the construction of extended fields.
+1. Remove the unused insertSelective method in Mapper.xml.
