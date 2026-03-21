@@ -256,3 +256,9 @@ The relevant code has been modified to support JDK9+. The changes are as follows
 1. Adjust the event sequence of StdProcessFsmListener to be consistent with StdProcessFlowListener.
 1. Add ExportRequestBuilder on the client side to support the construction of extended fields.
 1. Remove the unused insertSelective method in Mapper.xml.
+
+## V1.7.2
+1. The log printing switch function of TimeoutTemplate has been improved.
+1. The task detail page in the management backend supports custom pages; the semantic adjustment of empty configuration for pageId and formId (from "" to null).
+1. Fixed the issue of error reporting when clicking the edit button on the process list page.
+1. Added error node information in ProcessException when the error code is PR_0101.
