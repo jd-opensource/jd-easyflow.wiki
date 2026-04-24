@@ -262,3 +262,12 @@ The relevant code has been modified to support JDK9+. The changes are as follows
 1. The task detail page in the management backend supports custom pages; the semantic adjustment of empty configuration for pageId and formId (from "" to null).
 1. Fixed the issue of error reporting when clicking the edit button on the process list page.
 1. Added error node information in ProcessException when the error code is PR_0101.
+
+## V1.7.3
+* Spelling error correction: Fixed some spelling errors in words.
+* Distributed lock: Adjusted some non-static methods in LockUtil to static, and improved the support for expiration time in DbLockService.
+* BPMN: Fixed the issue with the format condition processing in BaseFlowNodeConverter's createExp, which is rarely used.
+* Process instance: Fixed the pageUrl redirection issue in ProcessInstanceController, which is rarely used.
+* Task approval: Changed the form element for the approver in the approval page from input to textarea, fixed the validation logic in ProcessTaskDomainService's canWithdrawTask, and fixed the logical deletion issue in processTaskMapper.xml's deleteByTaskNo.
+* State machine: Adjusted firstTransitionResut in FsmResult to firstTransitionResult.
+* Process engine: Fixed the assignment issue of loopMaxCount in LoopNodeAction.
