@@ -271,3 +271,9 @@ The relevant code has been modified to support JDK9+. The changes are as follows
 * Task approval: Changed the form element for the approver in the approval page from input to textarea, fixed the validation logic in ProcessTaskDomainService's canWithdrawTask, and fixed the logical deletion issue in processTaskMapper.xml's deleteByTaskNo.
 * State machine: Adjusted firstTransitionResut in FsmResult to firstTransitionResult.
 * Process engine: Fixed the assignment issue of loopMaxCount in LoopNodeAction.
+
+## V1.7.4
+* Enhancement: Added SQLite support for data  
+* Enhancement: Added border option to the BPMN designer property panel  
+* Enhancement: Process module now supports instanceNo parameter as input  
+* Improvement: Optimized English spelling
