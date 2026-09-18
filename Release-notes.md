@@ -277,3 +277,8 @@ The relevant code has been modified to support JDK9+. The changes are as follows
 * Enhancement: Added border option to the BPMN designer property panel  
 * Enhancement: Process module now supports instanceNo parameter as input  
 * Improvement: Optimized English spelling
+
+## V1.7.5
+* Feature Enhancement: Upgraded bpmnjs to 18.16.0
+* Feature Enhancement: Added support for querying all pending tasks and time range filtering in task approval
+* Bug Fix: Fixed the incorrect condition check for createdDateStart in ProcessTaskMapper.xml
