@@ -282,3 +282,11 @@ The relevant code has been modified to support JDK9+. The changes are as follows
 * Feature Enhancement: Upgraded bpmnjs to 18.16.0
 * Feature Enhancement: Added support for querying all pending tasks and time range filtering in task approval
 * Bug Fix: Fixed the incorrect condition check for createdDateStart in ProcessTaskMapper.xml
+
+## V1.7.6
+1. Fixed the issue of incorrect node indexing in Flow.setNodeList(), enabling accurate positioning when navigating to previous/next nodes.  
+1. Resolved a counter race condition in MultipleThreadFlowRunner that could prematurely determine workflow completion during parallel execution.  
+1. Corrected a typo in ProcessRuntimeManager.getActiveProcessInstanceByProcessTypeAndBizNo, where the process type comparison was incorrectly self-referenced in cache hit conditions.  
+1. Fixed an issue in ProcessRuntimeManager.getNodeInstances where context objects were mistakenly stored in cache, causing node instance cache invalidation.  
+1. Addressed semantic inconsistency in BaseFlowRunner where empty successor node arrays were not properly excluded from end-node counting.  
+1. Enhanced FsmManager.loadFsm with null protection for fsmPath and support for loading multiple paths separated by commas, aligning its capabilities with FlowEngineImpl.loadFlow.
