@@ -290,3 +290,14 @@ The relevant code has been modified to support JDK9+. The changes are as follows
 1. Fixed an issue in ProcessRuntimeManager.getNodeInstances where context objects were mistakenly stored in cache, causing node instance cache invalidation.  
 1. Addressed semantic inconsistency in BaseFlowRunner where empty successor node arrays were not properly excluded from end-node counting.  
 1. Enhanced FsmManager.loadFsm with null protection for fsmPath and support for loading multiple paths separated by commas, aligning its capabilities with FlowEngineImpl.loadFlow.
+
+## V2.7.7
+
+1. Renamed public Lock APIs: doInlock → doInLock, doInlockWithKey → doInLockWithKey, accquireLock → acquireLock
+1. Added a check in Fsm: "exit if neither the state nor the event has changed, and the previous transition did not post a new state/event", fixing an infinite loop caused by the filter short-circuiting
+1. In the Process module, the two flush points AFTER_NODE and AFTER_PROCESS were swapped; they have been corrected
+1. In the Process module, the PROCESS_INSTANCE_START event now passes the fully created instance object
+1. In Mapper.xml, prefix queries changed from || '%' to concat(..., '%')
+1. After a successful distributed-lock renewal, the local expiration time is now refreshed; the renewal Lua script now includes the previously missing ARGV[2] parameter
+1. In the BPMN designer, note-box dragging and width resizing are now converted according to the canvas zoom level, fixing the issue where notes could not be dragged/resized after zooming
+1. Other minor feature improvements and bug fixes
